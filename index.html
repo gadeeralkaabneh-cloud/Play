@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<title>Selena Kids - مركز ترفيهي للأطفال</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<!-- Google Font -->
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;800&display=swap" rel="stylesheet">
+
+<style>
+*{
+  box-sizing:border-box;
+  font-family:'Cairo', sans-serif;
+}
+
+body{
+  margin:0;
+  background: linear-gradient(135deg, #ffd6e8, #e0f7ff);
+  color:#333;
+}
+
+header{
+  background: linear-gradient(135deg, #ff7ab6, #7ad7ff);
+  padding:20px;
+  text-align:center;
+  color:white;
+  box-shadow:0 10px 30px rgba(0,0,0,0.2);
+}
+
+header h1{
+  margin:0;
+  font-size:32px;
+}
+
+nav{
+  margin-top:10px;
+}
+
+nav a{
+  color:white;
+  margin:0 10px;
+  text-decoration:none;
+  font-weight:bold;
+}
+
+.hero{
+  display:flex;
+  flex-wrap:wrap;
+  align-items:center;
+  justify-content:center;
+  padding:40px 20px;
+}
+
+.hero-text{
+  max-width:500px;
+}
+
+.hero-text h2{
+  font-size:28px;
+}
+
+.hero-text p{
+  font-size:18px;
+  line-height:1.8;
+}
+
+.open-badge{
+  display:inline-block;
+  background:#2ecc71;
+  color:white;
+  padding:8px 20px;
+  border-radius:30px;
+  font-weight:bold;
+  margin-top:10px;
+  animation:pulse 1.5s infinite;
+}
+
+@keyframes pulse{
+  0%{transform:scale(1);}
+  50%{transform:scale(1.05);}
+  100%{transform:scale(1);}
+}
+
+.hero img{
+  width:300px;
+  max-width:90%;
+  margin:20px;
+  border-radius:30px;
+  box-shadow:0 20px 40px rgba(0,0,0,0.3);
+  transform: perspective(800px) rotateY(-10deg);
+}
+
+.section{
+  padding:50px 20px;
+  text-align:center;
+}
+
+.section h2{
+  font-size:26px;
+  margin-bottom:20px;
+}
+
+.cards{
+  display:grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap:20px;
+  max-width:1100px;
+  margin:auto;
+}
+
+.card{
+  background:white;
+  border-radius:25px;
+  padding:20px;
+  box-shadow:0 15px 30px rgba(0,0,0,0.15);
+  transition:0.4s;
+  transform-style:preserve-3d;
+}
+
+.card:hover{
+  transform: translateY(-10px) scale(1.03) rotateX(5deg);
+}
+
+.card img{
+  width:100%;
+  border-radius:20px;
+  height:160px;
+  object-fit:cover;
+}
+
+.info{
+  background:#fff;
+  max-width:900px;
+  margin:auto;
+  border-radius:30px;
+  padding:30px;
+  box-shadow:0 20px 40px rgba(0,0,0,0.15);
+}
+
+.info p{
+  font-size:18px;
+  line-height:1.9;
+}
+
+.rating{
+  font-size:22px;
+  color:#f39c12;
+}
+
+footer{
+  background:#ff7ab6;
+  color:white;
+  text-align:center;
+  padding:20px;
+  margin-top:40px;
+}
+</style>
+</head>
+<body>
+
+<header>
+  <h1>🎈 Selena Kids 🎈</h1>
+  <div>مركز ترفيهي للأطفال</div>
+  <nav>
+    <a href="#home">الرئيسية</a>
+    <a href="#games">الألعاب</a>
+    <a href="#info">المعلومات</a>
+    <a href="#contact">تواصل معنا</a>
+  </nav>
+</header>
+
+<section class="hero" id="home">
+  <div class="hero-text">
+    <h2>أهلاً بكم في عالم المرح والسعادة للأطفال 🎉</h2>
+    <p>
+      مكان آمن وممتع للأطفال والعائلة، مليء بالألعاب والأنشطة الترفيهية التي تنمّي خيال الطفل وتمنحه وقتاً مليئاً بالفرح.
+    </p>
+    <div class="open-badge" id="openStatus">🟢 مفتوح الآن</div>
+  </div>
+
+  <img src="https://images.unsplash.com/photo-1546519638-68e109498ffc?q=80&w=800" alt="Kids Play">
+</section>
+
+<section class="section" id="games">
+  <h2>🎮 الألعاب والأنشطة</h2>
+  <div class="cards">
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1596464716127-f2a82984de30?q=80&w=800">
+      <h3>بيت الكرات</h3>
+      <p>مساحة مليئة بالكرات الملونة للمرح واللعب.</p>
+    </div>
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1600508774634-4e11d34730e2?q=80&w=800">
+      <h3>الزحاليق</h3>
+      <p>ألعاب انزلاق آمنة وممتعة للأطفال.</p>
+    </div>
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1526666923127-b2970f64b422?q=80&w=800">
+      <h3>ألعاب الذكاء</h3>
+      <p>ألعاب تعليمية لتنمية التفكير والإبداع.</p>
+    </div>
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1503455637927-730bce8583c0?q=80&w=800">
+      <h3>منطقة الرسم</h3>
+      <p>مساحة خاصة للإبداع والتلوين.</p>
+    </div>
+
+  </div>
+</section>
+
+<section class="section" id="info">
+  <h2>ℹ️ معلومات المركز</h2>
+  <div class="info">
+    <p>
+      📍 <b>العنوان:</b> شارع الكرامة – الزرقاء – الأردن
+    </p>
+    <p>
+      🕒 <b>أوقات العمل:</b> يوميًا من 11:00 صباحًا حتى 11:00 مساءً (قد تختلف قليلًا)
+    </p>
+    <p>
+      ⭐ <b>التقييم:</b> <span class="rating">4.9 / 5</span> (حوالي 240 تقييم)
+    </p>
+    <p>
+      🧸 هذا المكان مخصص للترفيه العائلي وللأطفال، ويوفر بيئة آمنة، ممتعة، ومليئة بالحركة والضحك.
+    </p>
+  </div>
+</section>
+
+<section class="section" id="contact">
+  <h2>📞 تواصل معنا</h2>
+  <p style="font-size:20px;">
+    زورونا في: <b>شارع الكرامة – الزرقاء – الأردن</b>  
+  </p>
+</section>
+
+<footer>
+  جميع الحقوق محفوظة © Selena Kids 2026
+</footer>
+
+<script>
+// تغيير حالة مفتوح / مغلق حسب الوقت
+const now = new Date();
+const hour = now.getHours();
+const openStatus = document.getElementById("openStatus");
+
+if(hour >= 11 && hour < 23){
+  openStatus.innerText = "🟢 مفتوح الآن";
+  openStatus.style.background = "#2ecc71";
+}else{
+  openStatus.innerText = "🔴 مغلق الآن";
+  openStatus.style.background = "#e74c3c";
+}
+</script>
+
+</body>
+</html>
+
